@@ -1,0 +1,12 @@
+{
+ "RB_analytic_theta": 39.468131227802836,
+ "RB_boot_theta": -4.215574735921883,
+ "RB_delta_prop": 39.85225290517256,
+ "RB_boot_prop": -9.166255310783969,
+ "RRMSE_analytic_theta": 97.1846948909103,
+ "RRMSE_boot_theta": 27.283224203447464,
+ "RRMSE_delta_prop": 104.34091940643275,
+ "RRMSE_boot_prop": 30.752738377250733,
+ "R": 100,
+ "B": 100
+}

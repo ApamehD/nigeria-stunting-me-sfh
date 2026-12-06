@@ -1,0 +1,15 @@
+{
+ "dSigma_rel_err": [
+  4.6900154458339736e-11,
+  1.3386882659643726e-11,
+  7.108479403029344e-12,
+  4.432770470412056e-10,
+  2.3837990415796906e-09
+ ],
+ "cor2_naive_mse_maxrelerr": 0.025204954188891127,
+ "cor2_bp_mse_maxrelerr": 0.02303886475444572,
+ "cor2_condition_agrees": true,
+ "cor2_n_condition_true": 37,
+ "cor2_bp_le_both": true,
+ "thm1_g1_maxrelerr": 0.02152266717696305
+}

@@ -1,0 +1,517 @@
+yr,lvl,area,ind,val,dw,du
+2013,1,North Central,sstunt,14.3,3764,4116
+2013,2,FCT Abuja,sstunt,9,184,456
+2013,2,Benue,sstunt,10.4,838,580
+2013,2,Kogi,sstunt,10.7,362,441
+2013,2,Kwara,sstunt,10.1,383,644
+2013,2,Nasarawa,sstunt,19.9,398,579
+2013,2,Niger,sstunt,16.9,1183,821
+2013,2,Plateau,sstunt,18.5,416,595
+2013,1,North East,sstunt,23.6,4286,5213
+2013,2,Adamawa,sstunt,12.7,645,882
+2013,2,Bauchi,sstunt,30.9,1024,1083
+2013,2,Borno,sstunt,13.7,760,416
+2013,2,Gombe,sstunt,27.2,473,938
+2013,2,Taraba,sstunt,23.8,675,1090
+2013,2,Yobe,sstunt,31.1,709,804
+2013,1,North West,sstunt,36.2,9049,7530
+2013,2,Jigawa,sstunt,41.5,1147,1042
+2013,2,Kaduna,sstunt,41.7,1054,622
+2013,2,Kano,sstunt,31.1,2372,1647
+2013,2,Katsina,sstunt,38,1358,1159
+2013,2,Kebbi,sstunt,42.7,889,844
+2013,2,Sokoto,sstunt,30.8,929,1087
+2013,2,Zamfara,sstunt,33.5,1301,1129
+2013,1,South East,sstunt,5.8,2455,2513
+2013,2,Abia,sstunt,6.2,299,464
+2013,2,Anambra,sstunt,9.2,498,420
+2013,2,Ebonyi,sstunt,6.1,671,645
+2013,2,Enugu,sstunt,2.5,495,547
+2013,2,Imo,sstunt,4.7,493,437
+2013,1,South West,sstunt,8.5,4016,3575
+2013,2,Ekiti,sstunt,7.3,188,493
+2013,2,Lagos,sstunt,6.3,1141,846
+2013,2,Ogun,sstunt,9.9,677,494
+2013,2,Ondo,sstunt,10.4,523,594
+2013,2,Osun,sstunt,7.9,429,523
+2013,2,Oyo,sstunt,9.6,1059,625
+2013,1,South South,sstunt,8.3,2619,3359
+2013,2,Akwa Ibom,sstunt,10.9,424,533
+2013,2,Bayelsa,sstunt,8.8,217,733
+2013,2,Cross River,sstunt,8.5,514,515
+2013,2,Delta,sstunt,8.6,493,594
+2013,2,Edo,sstunt,6.8,349,519
+2013,2,Rivers,sstunt,6.8,622,465
+2013,1,North Central,stunt,29.3,3764,4116
+2013,2,FCT Abuja,stunt,20.6,184,456
+2013,2,Benue,stunt,22.6,838,580
+2013,2,Kogi,stunt,23.1,362,441
+2013,2,Kwara,stunt,27.1,383,644
+2013,2,Nasarawa,stunt,34.5,398,579
+2013,2,Niger,stunt,34.2,1183,821
+2013,2,Plateau,stunt,35.8,416,595
+2013,1,North East,stunt,42.3,4286,5213
+2013,2,Adamawa,stunt,34.3,645,882
+2013,2,Bauchi,stunt,50.8,1024,1083
+2013,2,Borno,stunt,26.8,760,416
+2013,2,Gombe,stunt,47.5,473,938
+2013,2,Taraba,stunt,43.4,675,1090
+2013,2,Yobe,stunt,49.3,709,804
+2013,1,North West,stunt,54.8,9049,7530
+2013,2,Jigawa,stunt,59,1147,1042
+2013,2,Kaduna,stunt,56.6,1054,622
+2013,2,Kano,stunt,48.3,2372,1647
+2013,2,Katsina,stunt,58.5,1358,1159
+2013,2,Kebbi,stunt,60.6,889,844
+2013,2,Sokoto,stunt,51.6,929,1087
+2013,2,Zamfara,stunt,55.9,1301,1129
+2013,1,South East,stunt,16,2455,2513
+2013,2,Abia,stunt,17.3,299,464
+2013,2,Anambra,stunt,18.4,498,420
+2013,2,Ebonyi,stunt,16.2,671,645
+2013,2,Enugu,stunt,11.7,495,547
+2013,2,Imo,stunt,16.9,493,437
+2013,1,South West,stunt,22.2,4016,3575
+2013,2,Ekiti,stunt,19.2,188,493
+2013,2,Lagos,stunt,17,1141,846
+2013,2,Ogun,stunt,23.8,677,494
+2013,2,Ondo,stunt,24,523,594
+2013,2,Osun,stunt,20.5,429,523
+2013,2,Oyo,stunt,27.2,1059,625
+2013,1,South South,stunt,18.3,2619,3359
+2013,2,Akwa Ibom,stunt,22.4,424,533
+2013,2,Bayelsa,stunt,20.5,217,733
+2013,2,Cross River,stunt,21.7,514,515
+2013,2,Delta,stunt,14.9,493,594
+2013,2,Edo,stunt,15.8,349,519
+2013,2,Rivers,stunt,16.1,622,465
+2013,1,North Central,waste,11.7,3764,4116
+2013,2,FCT Abuja,waste,13.8,184,456
+2013,2,Benue,waste,7.8,838,580
+2013,2,Kogi,waste,9.5,362,441
+2013,2,Kwara,waste,6.5,383,644
+2013,2,Nasarawa,waste,9.8,398,579
+2013,2,Niger,waste,17.7,1183,821
+2013,2,Plateau,waste,10.5,416,595
+2013,1,North East,waste,19.5,4286,5213
+2013,2,Adamawa,waste,14.5,645,882
+2013,2,Bauchi,waste,23.3,1024,1083
+2013,2,Borno,waste,28.2,760,416
+2013,2,Gombe,waste,14.2,473,938
+2013,2,Taraba,waste,7.9,675,1090
+2013,2,Yobe,waste,23.6,709,804
+2013,1,North West,waste,27.1,9049,7530
+2013,2,Jigawa,waste,17,1147,1042
+2013,2,Kaduna,waste,41.7,1054,622
+2013,2,Kano,waste,39.7,2372,1647
+2013,2,Katsina,waste,24.3,1358,1159
+2013,2,Kebbi,waste,18.1,889,844
+2013,2,Sokoto,waste,19.3,929,1087
+2013,2,Zamfara,waste,16.2,1301,1129
+2013,1,South East,waste,11.9,2455,2513
+2013,2,Abia,waste,11,299,464
+2013,2,Anambra,waste,17.3,498,420
+2013,2,Ebonyi,waste,10.5,671,645
+2013,2,Enugu,waste,8.9,495,547
+2013,2,Imo,waste,11.8,493,437
+2013,1,South West,waste,10,4016,3575
+2013,2,Ekiti,waste,8.3,188,493
+2013,2,Lagos,waste,11.3,1141,846
+2013,2,Ogun,waste,10,677,494
+2013,2,Ondo,waste,6.6,523,594
+2013,2,Osun,waste,11.1,429,523
+2013,2,Oyo,waste,10.1,1059,625
+2013,1,South South,waste,11.1,2619,3359
+2013,2,Akwa Ibom,waste,10.5,424,533
+2013,2,Bayelsa,waste,5.2,217,733
+2013,2,Cross River,waste,9.8,514,515
+2013,2,Delta,waste,17,493,594
+2013,2,Edo,waste,10.5,349,519
+2013,2,Rivers,waste,10.5,622,465
+2013,1,North Central,under,18.5,3764,4116
+2013,2,FCT Abuja,under,12.6,184,456
+2013,2,Benue,under,11.3,838,580
+2013,2,Kogi,under,14.6,362,441
+2013,2,Kwara,under,13.8,383,644
+2013,2,Nasarawa,under,20.9,398,579
+2013,2,Niger,under,26,1183,821
+2013,2,Plateau,under,19.9,416,595
+2013,1,North East,under,30.8,4286,5213
+2013,2,Adamawa,under,23.1,645,882
+2013,2,Bauchi,under,40.6,1024,1083
+2013,2,Borno,under,23.3,760,416
+2013,2,Gombe,under,32,473,938
+2013,2,Taraba,under,24.5,675,1090
+2013,2,Yobe,under,36.6,709,804
+2013,1,North West,under,47.4,9049,7530
+2013,2,Jigawa,under,44.1,1147,1042
+2013,2,Kaduna,under,57.6,1054,622
+2013,2,Kano,under,58,2372,1647
+2013,2,Katsina,under,46,1358,1159
+2013,2,Kebbi,under,39,889,844
+2013,2,Sokoto,under,37.7,929,1087
+2013,2,Zamfara,under,37,1301,1129
+2013,1,South East,under,11.4,2455,2513
+2013,2,Abia,under,11.6,299,464
+2013,2,Anambra,under,14.1,498,420
+2013,2,Ebonyi,under,12.4,671,645
+2013,2,Enugu,under,7.1,495,547
+2013,2,Imo,under,11.6,493,437
+2013,1,South West,under,14.9,4016,3575
+2013,2,Ekiti,under,10.4,188,493
+2013,2,Lagos,under,12.9,1141,846
+2013,2,Ogun,under,18.3,677,494
+2013,2,Ondo,under,13.4,523,594
+2013,2,Osun,under,11.5,429,523
+2013,2,Oyo,under,17.7,1059,625
+2013,1,South South,under,12.8,2619,3359
+2013,2,Akwa Ibom,under,15.1,424,533
+2013,2,Bayelsa,under,10,217,733
+2013,2,Cross River,under,14.8,514,515
+2013,2,Delta,under,15.4,493,594
+2013,2,Edo,under,7.6,349,519
+2013,2,Rivers,under,11.4,622,465
+2018,1,North Central,sstunt,10.5,1792,2188
+2018,2,FCT Abuja,sstunt,9.4,87,298
+2018,2,Benue,sstunt,6.7,415,374
+2018,2,Kogi,sstunt,7.8,159,214
+2018,2,Kwara,sstunt,12.8,202,261
+2018,2,Nasarawa,sstunt,11.9,195,300
+2018,2,Niger,sstunt,11,478,423
+2018,2,Plateau,sstunt,15.2,256,318
+2018,1,North East,sstunt,26.3,1966,2219
+2018,2,Adamawa,sstunt,15.1,279,315
+2018,2,Bauchi,sstunt,29.4,447,442
+2018,2,Borno,sstunt,24.6,402,347
+2018,2,Gombe,sstunt,26.9,221,400
+2018,2,Taraba,sstunt,19.4,243,348
+2018,2,Yobe,sstunt,37,373,367
+2018,1,North West,sstunt,30.7,3570,2898
+2018,2,Jigawa,sstunt,36,415,415
+2018,2,Kaduna,sstunt,22.1,688,421
+2018,2,Kano,sstunt,29.7,754,562
+2018,2,Katsina,sstunt,35.9,748,478
+2018,2,Kebbi,sstunt,37.6,323,360
+2018,2,Sokoto,sstunt,34.6,263,299
+2018,2,Zamfara,sstunt,23.9,378,363
+2018,1,South East,sstunt,5.7,1668,1843
+2018,2,Abia,sstunt,6.4,187,286
+2018,2,Anambra,sstunt,3.6,540,447
+2018,2,Ebonyi,sstunt,9.6,392,488
+2018,2,Enugu,sstunt,4.5,220,263
+2018,2,Imo,sstunt,4.9,330,359
+2018,1,South West,sstunt,8.6,2294,1863
+2018,2,Ekiti,sstunt,6.8,166,287
+2018,2,Lagos,sstunt,5.8,684,355
+2018,2,Ogun,sstunt,7.5,357,309
+2018,2,Ondo,sstunt,6.7,177,235
+2018,2,Osun,sstunt,7.5,314,278
+2018,2,Oyo,sstunt,14.2,596,399
+2018,1,South South,sstunt,4.8,1300,1370
+2018,2,Akwa Ibom,sstunt,4.4,236,254
+2018,2,Bayelsa,sstunt,6.1,105,282
+2018,2,Cross River,sstunt,5.6,121,164
+2018,2,Delta,sstunt,7.5,236,198
+2018,2,Edo,sstunt,4.5,151,160
+2018,2,Rivers,sstunt,3.1,451,312
+2018,1,North Central,stunt,28.7,1792,2188
+2018,2,FCT Abuja,stunt,21.2,87,298
+2018,2,Benue,stunt,20.8,415,374
+2018,2,Kogi,stunt,20,159,214
+2018,2,Kwara,stunt,32.9,202,261
+2018,2,Nasarawa,stunt,31.4,195,300
+2018,2,Niger,stunt,28.2,478,423
+2018,2,Plateau,stunt,44.7,256,318
+2018,1,North East,stunt,49.1,1966,2219
+2018,2,Adamawa,stunt,39.7,279,315
+2018,2,Bauchi,stunt,54.7,447,442
+2018,2,Borno,stunt,45.1,402,347
+2018,2,Gombe,stunt,51.2,221,400
+2018,2,Taraba,stunt,41.9,243,348
+2018,2,Yobe,stunt,57.2,373,367
+2018,1,North West,stunt,56.8,3570,2898
+2018,2,Jigawa,stunt,64,415,415
+2018,2,Kaduna,stunt,48.1,688,421
+2018,2,Kano,stunt,56.9,754,562
+2018,2,Katsina,stunt,60.5,748,478
+2018,2,Kebbi,stunt,66.1,323,360
+2018,2,Sokoto,stunt,54.8,263,299
+2018,2,Zamfara,stunt,50.8,378,363
+2018,1,South East,stunt,18.4,1668,1843
+2018,2,Abia,stunt,22.2,187,286
+2018,2,Anambra,stunt,14,540,447
+2018,2,Ebonyi,stunt,25.2,392,488
+2018,2,Enugu,stunt,14.8,220,263
+2018,2,Imo,stunt,17.6,330,359
+2018,1,South West,stunt,24.7,2294,1863
+2018,2,Ekiti,stunt,22.1,166,287
+2018,2,Lagos,stunt,17.2,684,355
+2018,2,Ogun,stunt,26.6,357,309
+2018,2,Ondo,stunt,20.4,177,235
+2018,2,Osun,stunt,23.7,314,278
+2018,2,Oyo,stunt,34.5,596,399
+2018,1,South South,stunt,19.7,1300,1370
+2018,2,Akwa Ibom,stunt,19.6,236,254
+2018,2,Bayelsa,stunt,24.9,105,282
+2018,2,Cross River,stunt,22.9,121,164
+2018,2,Delta,stunt,23.7,236,198
+2018,2,Edo,stunt,16,151,160
+2018,2,Rivers,stunt,16.8,451,312
+2018,1,North Central,waste,5.6,1797,2197
+2018,2,FCT Abuja,waste,3,88,301
+2018,2,Benue,waste,8.9,417,377
+2018,2,Kogi,waste,3.9,160,215
+2018,2,Kwara,waste,7.3,202,261
+2018,2,Nasarawa,waste,5.6,195,300
+2018,2,Niger,waste,4.7,478,423
+2018,2,Plateau,waste,2.4,257,320
+2018,1,North East,waste,9.7,1985,2240
+2018,2,Adamawa,waste,4.2,278,313
+2018,2,Bauchi,waste,8.5,449,444
+2018,2,Borno,waste,16,406,350
+2018,2,Gombe,waste,7.8,228,411
+2018,2,Taraba,waste,5.3,245,350
+2018,2,Yobe,waste,12.4,380,372
+2018,1,North West,waste,9,3608,2921
+2018,2,Jigawa,waste,9.6,419,420
+2018,2,Kaduna,waste,4.8,692,420
+2018,2,Kano,waste,6.4,764,569
+2018,2,Katsina,waste,10.5,770,493
+2018,2,Kebbi,waste,12.3,320,356
+2018,2,Sokoto,waste,17.9,260,297
+2018,2,Zamfara,waste,9.1,382,366
+2018,1,South East,waste,4.5,1670,1843
+2018,2,Abia,waste,9,188,287
+2018,2,Anambra,waste,2.3,543,448
+2018,2,Ebonyi,waste,4.5,391,487
+2018,2,Enugu,waste,2.2,220,263
+2018,2,Imo,waste,6.9,329,358
+2018,1,South West,waste,4.9,2290,1860
+2018,2,Ekiti,waste,3.3,166,287
+2018,2,Lagos,waste,6.4,682,354
+2018,2,Ogun,waste,5.7,357,309
+2018,2,Ondo,waste,3.3,176,234
+2018,2,Osun,waste,4.5,315,278
+2018,2,Oyo,waste,3.9,595,398
+2018,1,South South,waste,4.3,1299,1373
+2018,2,Akwa Ibom,waste,4.2,236,254
+2018,2,Bayelsa,waste,1.3,106,286
+2018,2,Cross River,waste,5,121,163
+2018,2,Delta,waste,2,233,196
+2018,2,Edo,waste,3.3,150,161
+2018,2,Rivers,waste,6.4,452,313
+2018,1,North Central,under,14.8,1798,2196
+2018,2,FCT Abuja,under,12.1,87,298
+2018,2,Benue,under,12.6,420,380
+2018,2,Kogi,under,10.2,159,214
+2018,2,Kwara,under,18.6,202,261
+2018,2,Nasarawa,under,20.5,195,300
+2018,2,Niger,under,14.4,478,423
+2018,2,Plateau,under,15.3,257,320
+2018,1,North East,under,29.9,1994,2252
+2018,2,Adamawa,under,19.1,279,315
+2018,2,Bauchi,under,31.9,450,445
+2018,2,Borno,under,28.2,408,354
+2018,2,Gombe,under,30.4,228,412
+2018,2,Taraba,under,21.9,244,350
+2018,2,Yobe,under,41.9,384,376
+2018,1,North West,under,34.7,3630,2944
+2018,2,Jigawa,under,42.3,422,422
+2018,2,Kaduna,under,22.1,694,422
+2018,2,Kano,under,30.8,764,569
+2018,2,Katsina,under,39.3,772,495
+2018,2,Kebbi,under,46.4,322,359
+2018,2,Sokoto,under,42.8,265,302
+2018,2,Zamfara,under,32.5,391,375
+2018,1,South East,under,10.4,1672,1845
+2018,2,Abia,under,14.6,188,287
+2018,2,Anambra,under,6.5,543,448
+2018,2,Ebonyi,under,15.8,392,488
+2018,2,Enugu,under,6.1,220,263
+2018,2,Imo,under,10.9,330,359
+2018,1,South West,under,14.8,2297,1866
+2018,2,Ekiti,under,11.1,166,288
+2018,2,Lagos,under,13.3,684,355
+2018,2,Ogun,under,16.3,357,309
+2018,2,Ondo,under,11.9,177,235
+2018,2,Osun,under,14.4,315,279
+2018,2,Oyo,under,18,597,400
+2018,1,South South,under,10,1303,1375
+2018,2,Akwa Ibom,under,8.9,236,254
+2018,2,Bayelsa,under,13.4,106,286
+2018,2,Cross River,under,11.8,121,164
+2018,2,Delta,under,13,236,198
+2018,2,Edo,under,10.7,151,160
+2018,2,Rivers,under,7.4,452,313
+2024,1,North Central,sstunt,14.8,1741,1827
+2024,2,FCT Abuja,sstunt,3.9,158,174
+2024,2,Benue,sstunt,9.6,215,210
+2024,2,Kogi,sstunt,15.2,173,267
+2024,2,Kwara,sstunt,18,196,243
+2024,2,Nasarawa,sstunt,13.6,269,305
+2024,2,Niger,sstunt,17.2,492,338
+2024,2,Plateau,sstunt,19.8,239,290
+2024,1,North East,sstunt,26.6,1798,1819
+2024,2,Adamawa,sstunt,26.7,234,293
+2024,2,Bauchi,sstunt,32.3,533,338
+2024,2,Borno,sstunt,23.4,367,286
+2024,2,Gombe,sstunt,25,173,316
+2024,2,Taraba,sstunt,20.8,194,237
+2024,2,Yobe,sstunt,25.2,297,349
+2024,1,North West,sstunt,27.8,3524,2541
+2024,2,Jigawa,sstunt,31.9,389,378
+2024,2,Kaduna,sstunt,16.8,670,384
+2024,2,Kano,sstunt,29.4,953,467
+2024,2,Katsina,sstunt,32.6,576,345
+2024,2,Kebbi,sstunt,35.2,287,389
+2024,2,Sokoto,sstunt,14.8,332,352
+2024,2,Zamfara,sstunt,39.2,317,226
+2024,1,South East,sstunt,6.5,1274,1826
+2024,2,Abia,sstunt,7,113,201
+2024,2,Anambra,sstunt,5.8,265,352
+2024,2,Ebonyi,sstunt,10.2,386,520
+2024,2,Enugu,sstunt,4.2,220,339
+2024,2,Imo,sstunt,3.9,291,414
+2024,1,South West,sstunt,6.6,1064,950
+2024,2,Ekiti,sstunt,4.8,61,129
+2024,2,Lagos,sstunt,2.1,235,138
+2024,2,Ogun,sstunt,6.1,244,177
+2024,2,Ondo,sstunt,12.3,108,128
+2024,2,Osun,sstunt,8.8,139,146
+2024,2,Oyo,sstunt,7.9,277,232
+2024,1,South South,sstunt,4.6,994,1208
+2024,2,Akwa Ibom,sstunt,9,160,203
+2024,2,Bayelsa,sstunt,10.6,80,212
+2024,2,Cross River,sstunt,5.1,103,155
+2024,2,Delta,sstunt,2.9,176,166
+2024,2,Edo,sstunt,3.6,140,185
+2024,2,Rivers,sstunt,2.2,336,287
+2024,1,North Central,stunt,36.8,1741,1827
+2024,2,FCT Abuja,stunt,16.3,158,174
+2024,2,Benue,stunt,25.3,215,210
+2024,2,Kogi,stunt,34.6,173,267
+2024,2,Kwara,stunt,40.8,196,243
+2024,2,Nasarawa,stunt,35,269,305
+2024,2,Niger,stunt,43.9,492,338
+2024,2,Plateau,stunt,46.4,239,290
+2024,1,North East,stunt,51.8,1798,1819
+2024,2,Adamawa,stunt,48.6,234,293
+2024,2,Bauchi,stunt,61.7,533,338
+2024,2,Borno,stunt,40.9,367,286
+2024,2,Gombe,stunt,50.6,173,316
+2024,2,Taraba,stunt,45.6,194,237
+2024,2,Yobe,stunt,54.5,297,349
+2024,1,North West,stunt,53.2,3524,2541
+2024,2,Jigawa,stunt,55.7,389,378
+2024,2,Kaduna,stunt,40.7,670,384
+2024,2,Kano,stunt,51.9,953,467
+2024,2,Katsina,stunt,64.6,576,345
+2024,2,Kebbi,stunt,60,287,389
+2024,2,Sokoto,stunt,42.8,332,352
+2024,2,Zamfara,stunt,64.2,317,226
+2024,1,South East,stunt,20.6,1274,1826
+2024,2,Abia,stunt,20.2,113,201
+2024,2,Anambra,stunt,12.9,265,352
+2024,2,Ebonyi,stunt,31.6,386,520
+2024,2,Enugu,stunt,15.2,220,339
+2024,2,Imo,stunt,17.3,291,414
+2024,1,South West,stunt,21.2,1064,950
+2024,2,Ekiti,stunt,17.1,61,129
+2024,2,Lagos,stunt,17.3,235,138
+2024,2,Ogun,stunt,17.7,244,177
+2024,2,Ondo,stunt,23.2,108,128
+2024,2,Osun,stunt,30.5,139,146
+2024,2,Oyo,stunt,23.1,277,232
+2024,1,South South,stunt,17.9,994,1208
+2024,2,Akwa Ibom,stunt,24.1,160,203
+2024,2,Bayelsa,stunt,27.6,80,212
+2024,2,Cross River,stunt,21,103,155
+2024,2,Delta,stunt,20,176,166
+2024,2,Edo,stunt,13.6,140,185
+2024,2,Rivers,stunt,12.3,336,287
+2024,1,North Central,waste,6.5,1749,1834
+2024,2,FCT Abuja,waste,7,157,173
+2024,2,Benue,waste,6.7,217,211
+2024,2,Kogi,waste,5.9,174,268
+2024,2,Kwara,waste,6.1,197,244
+2024,2,Nasarawa,waste,9.6,269,305
+2024,2,Niger,waste,5.8,496,342
+2024,2,Plateau,waste,4.8,239,291
+2024,1,North East,waste,8.1,1849,1880
+2024,2,Adamawa,waste,7,240,301
+2024,2,Bauchi,waste,5.2,544,346
+2024,2,Borno,waste,10.3,371,287
+2024,2,Gombe,waste,8.8,177,323
+2024,2,Taraba,waste,9.5,195,239
+2024,2,Yobe,waste,10.1,322,384
+2024,1,North West,waste,8.3,3575,2575
+2024,2,Jigawa,waste,13.2,393,380
+2024,2,Kaduna,waste,5.9,674,386
+2024,2,Kano,waste,10.4,978,478
+2024,2,Katsina,waste,6.7,572,346
+2024,2,Kebbi,waste,9.6,289,392
+2024,2,Sokoto,waste,6,332,351
+2024,2,Zamfara,waste,5.3,338,242
+2024,1,South East,waste,7,1277,1829
+2024,2,Abia,waste,8.2,114,202
+2024,2,Anambra,waste,9.8,263,350
+2024,2,Ebonyi,waste,6.5,390,526
+2024,2,Enugu,waste,3.9,220,339
+2024,2,Imo,waste,7.1,290,412
+2024,1,South West,waste,11,1062,950
+2024,2,Ekiti,waste,5,61,129
+2024,2,Lagos,waste,6,235,138
+2024,2,Ogun,waste,13.4,244,177
+2024,2,Ondo,waste,10.2,106,128
+2024,2,Osun,waste,11.8,139,146
+2024,2,Oyo,waste,14.4,277,232
+2024,1,South South,waste,11.3,994,1207
+2024,2,Akwa Ibom,waste,11.8,159,203
+2024,2,Bayelsa,waste,8.9,80,210
+2024,2,Cross River,waste,5.6,105,158
+2024,2,Delta,waste,15.1,175,165
+2024,2,Edo,waste,8,138,183
+2024,2,Rivers,waste,12.7,337,288
+2024,1,North Central,under,21.1,1752,1838
+2024,2,FCT Abuja,under,13.7,158,174
+2024,2,Benue,under,13.4,217,211
+2024,2,Kogi,under,21.1,174,268
+2024,2,Kwara,under,24.5,199,247
+2024,2,Nasarawa,under,22.9,269,305
+2024,2,Niger,under,23.7,496,342
+2024,2,Plateau,under,22.8,239,291
+2024,1,North East,under,33.4,1842,1872
+2024,2,Adamawa,under,32.5,243,306
+2024,2,Bauchi,under,33.4,545,347
+2024,2,Borno,under,28.1,378,294
+2024,2,Gombe,under,38.6,177,324
+2024,2,Taraba,under,31.4,195,239
+2024,2,Yobe,under,38.8,305,362
+2024,1,North West,under,33.8,3575,2572
+2024,2,Jigawa,under,41.9,394,381
+2024,2,Kaduna,under,24.7,675,387
+2024,2,Kano,under,38.4,977,479
+2024,2,Katsina,under,26.8,584,352
+2024,2,Kebbi,under,40.6,287,389
+2024,2,Sokoto,under,24.9,332,352
+2024,2,Zamfara,under,44.3,326,232
+2024,1,South East,under,16,1282,1837
+2024,2,Abia,under,16.3,114,202
+2024,2,Anambra,under,13,265,353
+2024,2,Ebonyi,under,22.4,392,528
+2024,2,Enugu,under,8.2,221,340
+2024,2,Imo,under,15.8,291,414
+2024,1,South West,under,21.8,1073,961
+2024,2,Ekiti,under,16.9,61,130
+2024,2,Lagos,under,14.3,242,143
+2024,2,Ogun,under,23.8,244,177
+2024,2,Ondo,under,17.8,106,130
+2024,2,Osun,under,27.9,140,147
+2024,2,Oyo,under,26.1,280,234
+2024,1,South South,under,16.8,996,1209
+2024,2,Akwa Ibom,under,22.6,161,204
+2024,2,Bayelsa,under,23,80,211
+2024,2,Cross River,under,16,104,156
+2024,2,Delta,under,19.6,176,166
+2024,2,Edo,under,13,140,185
+2024,2,Rivers,under,13,336,287

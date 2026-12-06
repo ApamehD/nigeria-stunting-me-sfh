@@ -1,0 +1,73 @@
+{
+ "tau2_c": 0.014802577933420095,
+ "share_persistent": 0.7921628665316482,
+ "weight_own_direct_mean": 0.5821402228539752,
+ "weight_own_direct_range": [
+  0.41891072456938344,
+  0.7288202730432454
+ ],
+ "weight_own_2018_mean": 0.2079817310682004,
+ "psi_range": [
+  0.0009615384615384616,
+  0.00390625
+ ],
+ "c_range": [
+  0.0008896797153024911,
+  0.003125
+ ],
+ "n24_range": [
+  128,
+  520
+ ],
+ "n18_range": [
+  160,
+  562
+ ],
+ "n24_sum": 10171,
+ "n18_sum": 12381,
+ "reliability_nonspatial_mean": 0.8893199339965002,
+ "reliability_range": [
+  0.8045341566784887,
+  0.9353060314980757
+ ],
+ "check_cor1_maxdiff_theta": 1.1102230246251565e-16,
+ "check_cor1_maxdiff_g1": 5.7462715141731735e-18,
+ "omega_nonspatial_range": [
+  0.3959984562093923,
+  0.6943390381192144
+ ],
+ "n_states_naive_worse_condition": 0,
+ "check_prop3_mc": [
+  0.320306496442946,
+  0.320264771485224
+ ],
+ "rho_lower_bound": -1.560562127186638,
+ "edges": 85,
+ "deg_mean": 4.594594594594595,
+ "deg_range": [
+  1,
+  10
+ ],
+ "rank_I_M_N": 3,
+ "screen_AIC": {
+  "north|sp_v=False": -138.34264312224337,
+  "north|sp_v=True": -160.4130396609291,
+  "north+fat|sp_v=False": -136.27101390668508,
+  "north+fat|sp_v=True": -157.84263495155756
+ },
+ "cvred_by_zone": {
+  "North Central": 27.1,
+  "North East": 27.8,
+  "North West": 26.4,
+  "South East": 10.7,
+  "South South": 20.9,
+  "South West": 27.8
+ },
+ "cvred_south_vs_north": [
+  20.338891826909702,
+  27.04802216562653
+ ],
+ "n24_south_mean": 234.35294117647058,
+ "n24_north_mean": 309.35,
+ "corr_cvred_n": -0.32653011200827764
+}
